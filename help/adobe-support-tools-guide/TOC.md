@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 5c224ff05365a96b1259adcde2bea70061fe27e5
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '397'
+source-wordcount: '403'
 ht-degree: 2%
 ---
 # Guía de herramientas y soporte de Adobe {#adobe-support-tools-guide}
@@ -35,7 +35,7 @@ ht-degree: 2%
   - [Adoptar la administración global](adobe-admin-console/adopt-global-administration.md)
   - [Administrar jerarquía de organización](adobe-admin-console/set-up-organizations.md)
   - [Crear informes de asignación de licencias para varias organizaciones y productos](adobe-admin-console/create-license-assignment-reports-for-multiple-organizations.md)
-  - [Seleccione una organización en Global Admin Console](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
+  - [Select es una organización en Global Admin Console](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
   - [Administración de administradores](adobe-admin-console/manage-administrators.md)
   - [Administración de perfiles de producto en Global Admin Console](adobe-admin-console/manage-product-profiles.md)
   - [Actualizar directivas de organización en Global Admin Console](adobe-admin-console/update-policies.md)
@@ -53,6 +53,7 @@ ht-degree: 2%
   - [Preguntas frecuentes](faq.md)
 - Asistencia de Adobe Commerce {#adobe-commerce-support}
   - [Resumen de asistencia de Adobe Commerce](adobe-commerce-support/adobe-commerce-support-overview.md)
+  - [Preguntas frecuentes sobre Adobe Commerce en la infraestructura en la nube](adobe-commerce-support/adobe-commerce-on-cloud-infrastructure-faq.md)
   - Preparación para las fiestas de Adobe Commerce {#adobe-commerce-holiday-readiness}
     - [Información general](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
     - [Optimización del rendimiento](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/performance-optimization.md)
