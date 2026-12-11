@@ -24,7 +24,7 @@ Se aplica a empresas y equipos.
 
 Adobe Admin Console es una ubicación central para administrar las autorizaciones de Adobe en toda la organización. Puede utilizarlo para administrar sus licencias, usuarios y pagos. Vaya aquí para [iniciar sesión en Admin Console](https://adminconsole.adobe.com). Para obtener más información, vea el siguiente [vídeo](https://helpx.adobe.com/es/enterprise/using/admin-console.html).
 
-Cada pestaña de Admin Console le permite realizar varias tareas. Seleccione el nombre de la ficha vinculada (la primera palabra de cada elemento) para saltar a esa sección.
+Cada pestaña de Admin Console le permite realizar varias tareas. Select utiliza el nombre de la pestaña vinculada (la primera palabra de cada elemento) para ir a esa sección.
 
 - [Información general](#overview): vea un resumen de las licencias adquiridas y las acciones rápidas para configurar su organización.
 - [Productos](#products): asigne licencias a usuarios y grupos. Como cliente de Enterprise, puede administrar perfiles de producto.
@@ -41,13 +41,13 @@ Si no puede iniciar sesión en Admin Console, consulte [Resolver problemas de in
 
 La ficha **[!UICONTROL Información general]** muestra de manera eficaz una gran cantidad de información sobre las licencias de productos. Muestra el estado de las licencias del plan, es decir, el número de licencias asignadas del total de licencias disponibles. También hay algunos vínculos rápidos disponibles para agregar usuarios y administradores.
 
-## Seleccione su organización
+## Select para su organización
 
 Un administrador puede pertenecer a varias organizaciones. Si una compañía tiene varias filiales que existen como organizaciones independientes, o si cada filial tiene un acuerdo de licencia independiente, se puede asignar el mismo administrador a todas las organizaciones.
 
 Si es administrador de varias organizaciones, puede cambiar de una organización a otra con el selector de organizaciones. La organización seleccionada muestra una marca de verificación verde junto al nombre de la organización.
 
-![Admin Console Seleccione su organización](assets/admin-console-select-your-org.png "Selector de organización")
+![Admin Console Select para su organización](assets/admin-console-select-your-org.png "Selector de organización")
 
 Si la organización forma parte de un Global Admin Console, aparece un icono de jerarquía junto al nombre de la organización. También puede ver la ruta de la organización y determinar su ubicación dentro de la jerarquía. Por ejemplo, en la captura de pantalla, el administrador es miembro de una organización de nivel superior y las organizaciones secundarias tienen una ruta de Global Admin Console como Organización principal > Organización secundaria, donde la organización secundaria está anidada en la organización principal. En este contexto, cada organización de la ruta es una Adobe Admin Console; una organización secundaria es una Admin Console secundaria de la jerarquía.
 

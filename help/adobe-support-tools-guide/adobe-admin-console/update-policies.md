@@ -25,7 +25,7 @@ topic_v2:
 source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
 workflow-type: tm+mt
 source-wordcount: '1045'
-ht-degree: 1%
+ht-degree: 2%
 ---
 # Actualizar directivas de organización en Global Admin Console
 
@@ -47,9 +47,9 @@ Por ejemplo, si la directiva **Reclamar dominios** se establece en *no permitido
 Para modificar las políticas de una organización, haga lo siguiente:
 
 1. En Global Admin Console, [seleccione una organización](https://helpx.adobe.com/es/enterprise/global-admin-console/overview.html) para editar y luego vaya a la pestaña **[!UICONTROL Políticas]**.
-1. Seleccione el conmutador de la política correspondiente para permitirlo o no. También puede bloquear una directiva para que nadie, excepto un administrador global de la [organización seleccionada](https://helpx.adobe.com/es/enterprise/global-admin-console/overview.html) o su organización principal, pueda cambiarla o desbloquearla.
+1. Select cambia la opción de la política correspondiente para permitirlo o no. También puede bloquear una directiva para que nadie, excepto un administrador global de la [organización seleccionada](https://helpx.adobe.com/es/enterprise/global-admin-console/overview.html) o su organización principal, pueda cambiarla o desbloquearla.
 1. Para bloquear una directiva, selecciona el icono **[!UICONTROL Bloquear]** ![Bloquear](./assets/lock.png). Al pasar el ratón por encima del bloqueo, se muestra el nombre de la organización seleccionada. Más información sobre [bloqueos de directivas](#policy-locks).
-1. Seleccione **[!UICONTROL Revisar cambios pendientes]** después de haber terminado de editar las organizaciones. Después de revisarlos, selecciona **[!UICONTROL Enviar cambios]** para [ejecutarlos](https://helpx.adobe.com/es/enterprise/global-admin-console/execute-jobs.html).
+1. Select **[!UICONTROL Revisar cambios pendientes]** después de haber terminado de editar las organizaciones. Después de revisarlos, selecciona **[!UICONTROL Enviar cambios]** para [ejecutarlos](https://helpx.adobe.com/es/enterprise/global-admin-console/execute-jobs.html).
 
 ## Bloqueos de directivas {#policy-locks}
 

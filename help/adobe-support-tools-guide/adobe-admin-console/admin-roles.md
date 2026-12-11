@@ -75,7 +75,7 @@ Para agregar o invitar a un administrador:
    >* Las opciones de esta pantalla dependen de su cuenta y de la función de administrador. Puede otorgar los mismos privilegios que tiene o privilegios para un rol suyo en la jerarquía.
    >* Como administrador del sistema de un equipo, solo puede asignar un rol de administrador: administrador del sistema.
 
-1. Seleccione uno o varios roles de administrador.
+1. Select tiene uno o más roles de administrador.
 1. Para tipos de administradores como administrador de productos, administrador de perfiles de producto y administrador de grupos de usuarios, seleccione los productos, perfiles y grupos específicos respectivamente.
 
    >[!NOTE]
