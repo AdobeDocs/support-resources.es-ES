@@ -56,7 +56,7 @@ Para Ensayo y producción profesionales, envíe un ticket de asistencia de Adobe
 
 Adobe gestiona el cambio en la infraestructura. Su equipo debe actualizar `.magento/services.yaml` y `.magento.app.yaml` según sea necesario e implementar la configuración del proyecto para que el cambio surta efecto.
 
-Consulte [Configurar servicios](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/services-yaml).
+Consulte [Configurar servicios](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/configure/service/services-yaml).
 
 #### ¿Puedo programar un cambio de servicio de ensayo profesional por adelantado?
 
@@ -70,7 +70,7 @@ Avisar a Adobe Infrastructure con un aviso mínimo de 48 horas laborables.
 - Espere a la confirmación final del Soporte de Adobe antes de considerar el cambio programado.
 - Adobe recomienda el modo de mantenimiento durante el cambio.
 
-Consulte [Prácticas recomendadas de servicios de actualización](https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services).
+Consulte [Prácticas recomendadas de servicios de actualización](https://experienceleague.adobe.com/es/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services).
 
 ### &#x200B;2. Actualizaciones de servicios y responsabilidades de la aplicación
 
@@ -88,7 +88,7 @@ Sí. Varios servicios, como MariaDB, Redis/Valkey, OpenSearch y RabbitMQ, se pue
 - Algunas actualizaciones de bases de datos requieren primero una actualización del sistema operativo.
 - Pruebe el cambio combinado en Pro Staging y, a continuación, confirme el plan de producción y la ventana de mantenimiento con el Soporte de Adobe.
 
-Consulte [Actualizar la versión de Commerce](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
+Consulte [Actualizar la versión de Commerce](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
 
 #### ¿Puedo actualizar los servicios en Pro Integration yo mismo?
 
@@ -108,13 +108,13 @@ No. No se garantiza que los mensajes pendientes sobrevivan a una actualización 
 
 Los datos del producto y del catálogo son seguros porque se almacenan en la base de datos de Commerce, no en OpenSearch. Sin embargo, los índices de búsqueda no se transfieren de forma fiable y deben reconstruirse con una reindexación completa después de la actualización. Hasta que finalice el reíndice, es posible que los productos no aparezcan en los resultados de búsqueda y categoría, por lo que debe programar la actualización y reindexar durante las horas de menor actividad. El tiempo de reindexación depende del tamaño del catálogo, desde minutos en el caso de los catálogos pequeños hasta unas pocas horas en el de los grandes.
 
-Consulte [Configurar el servicio OpenSearch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/opensearch).
+Consulte [Configurar el servicio OpenSearch](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/configure/service/opensearch).
 
 #### ¿Se conservarán mis sesiones y mi caché al pasar de Redis a Valkey?
 
 No. Considere el conmutador como la creación de una nueva caché. No se garantiza que se mantengan la caché y los datos de sesión existentes, y los usuarios cierran la sesión después de la migración. Planifique el cambio para una ventana de poco tráfico.
 
-Consulte [Configurar el servicio Valkey](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/valkey).
+Consulte [Configurar el servicio Valkey](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/configure/service/valkey).
 
 ### &#x200B;3. Tiempo de inactividad y preparación de actualizaciones
 
@@ -126,7 +126,7 @@ No. Adobe no garantiza que no haya tiempo de inactividad durante las actualizaci
 
 Un ingeniero de su equipo o socio de implementación debe permanecer en línea y disponible durante toda la ventana de actualización de producción programada para coordinarse con el soporte de Adobe, habilitar el modo de mantenimiento e implementar según sea necesario, y validar los flujos de trabajo empresariales y de aplicaciones críticos. Programar durante un período de poco tráfico o activar el modo de mantenimiento no reemplaza este requisito.
 
-Ver [Disponibilidad del cliente durante las actualizaciones](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades).
+Ver [Disponibilidad del cliente durante las actualizaciones](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades).
 
 #### ¿Seguirán estando disponibles la tienda y el administrador?
 
@@ -149,7 +149,7 @@ Asegúrese de que `.magento/services.yaml` refleje las versiones actualizadas de
 
 Implemente el entorno después de que Adobe complete el cambio de servicio, incluso si la versión de la aplicación de Commerce no ha cambiado. Para OpenSearch, planifique una reindexación completa. Para RabbitMQ, vuelva a implementar para reiniciar las colas de mensajes. A continuación, pida a su equipo que pruebe los flujos de trabajo de tienda, administración y aplicaciones críticas antes de considerar que la actualización se ha completado.
 
-Consulte [Actualizar la versión de Commerce](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
+Consulte [Actualizar la versión de Commerce](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version).
 
 ### &#x200B;4. Mantenimiento del sistema operativo
 
@@ -175,7 +175,7 @@ Se requiere mantenimiento rutinario. Si la fecha propuesta presenta un conflicto
 
 Por motivos de seguridad, Adobe no comparte los detalles específicos del paquete. Todas las actualizaciones se validan según los requisitos del sistema de Adobe Commerce.
 
-Consulte [Requisitos del sistema](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/system-requirements).
+Consulte [Requisitos del sistema](https://experienceleague.adobe.com/es/docs/commerce-operations/installation-guide/system-requirements).
 
 ### &#x200B;5. Copias de seguridad y recuperación
 
@@ -183,13 +183,13 @@ Consulte [Requisitos del sistema](https://experienceleague.adobe.com/en/docs/com
 
 Una reversión o un descenso de categoría no es estándar y se considera un último recurso. Adobe revisa si es técnicamente factible y adecuado después de evaluar los riesgos y el plan de recuperación; envíe un ticket de asistencia para discutir las opciones. Un servicio de base de datos degradado se inicia vacío, por lo que el equipo debe restaurar los datos desde una copia de seguridad o un volcado de la base de datos creada por el cliente. Antes de realizar la actualización, cree y valide las copias de seguridad de la base de datos y del código, y habilite el modo de mantenimiento en coordinación con el Soporte técnico de Adobe.
 
-Ver [Copia de seguridad (instantánea) en la nube: preguntas frecuentes](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade).
+Ver [Copia de seguridad (instantánea) en la nube: preguntas frecuentes](https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade).
 
 #### ¿Cómo se crea un backup manual?
 
-Para la integración de Starter y Pro, cree una copia de seguridad manual desde la consola en la nube o una instantánea desde la CLI de la nube. Debe tener un [rol de administrador](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access) para el entorno. Una copia de seguridad manual se puede restaurar en un plazo de siete días.
+Para la integración de Starter y Pro, cree una copia de seguridad manual desde la consola en la nube o una instantánea desde la CLI de la nube. Debe tener un [rol de administrador](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/project/user-access) para el entorno. Una copia de seguridad manual se puede restaurar en un plazo de siete días.
 
-Para Ensayo y Producción Pro, cree un volcado de base de datos cuando necesite una copia de seguridad manual de base de datos independiente. Su equipo es responsable de la creación y restauración de los volcados de base de datos; Adobe/Platform no realiza estas operaciones de volcado/restauración administradas por el cliente. Consulte [Hacer una copia de seguridad de la base de datos](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
+Para Ensayo y Producción Pro, cree un volcado de base de datos cuando necesite una copia de seguridad manual de base de datos independiente. Su equipo es responsable de la creación y restauración de los volcados de base de datos; Adobe/Platform no realiza estas operaciones de volcado/restauración administradas por el cliente. Consulte [Hacer una copia de seguridad de la base de datos](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
 
 También puede realizar copias de seguridad del código directamente en los clústeres de ensayo y producción de Pro. El comando siguiente crea un archivo comprimido en `var/support` a partir de las rutas de acceso de aplicación y proyecto enumeradas, al tiempo que excluye `pub/media`. No realiza una copia de seguridad de la base de datos; cree un volcado de base de datos independiente cuando sea necesario. Revise las rutas y exclusiones incluidas para su proyecto antes de depender del archivo. Ejecute el comando en el terminal, ajustándolo para las carpetas o rutas que desee incluir o excluir:
 
@@ -198,7 +198,7 @@ mkdir -p var/support
 /usr/bin/nice -n 15 /bin/tar -czhf var/support/code-$(date +"%Y%m%d%H%M%p").tar.gz app bin composer.* dev lib pub/*.php pub/errors setup vendor --exclude='pub/media'
 ```
 
-Consulte [Administración de copias de seguridad](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/snapshots).
+Consulte [Administración de copias de seguridad](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/storage/snapshots).
 
 #### ¿Cómo puedo solicitar la restauración desde una copia de seguridad automática?
 
@@ -210,7 +210,7 @@ El tiempo necesario para volcar una base de datos depende del tamaño y el entor
 
 Para las restauraciones manuales de instantáneas aptas, Experience League proporciona ejemplos que van desde aproximadamente una hora para una base de datos de 60 GB a cinco horas para una base de datos de más de 200 GB. Son estimaciones de restauración, no garantías, y la restauración manual de instantáneas no está disponible para Ensayo o Producción Pro.
 
-Consulte [Hacer una copia de seguridad de la base de datos](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
+Consulte [Hacer una copia de seguridad de la base de datos](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/storage/database-dump).
 
 ### &#x200B;6. Capacidad, almacenamiento y escalado automático
 
@@ -218,7 +218,7 @@ Consulte [Hacer una copia de seguridad de la base de datos](https://experiencele
 
 Si utiliza un entorno de integración Pro de tamaño estándar, puede solicitar una actualización a la integración mejorada a través del soporte de Adobe Commerce.
 
-La integración mejorada proporciona más recursos, pero es posible que no resuelva todos los problemas de rendimiento. El beneficio depende de los requisitos de recursos de la aplicación. Para ver las prácticas de rendimiento del entorno de integración, consulte [Directrices del entorno de integración](https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment).
+La integración mejorada proporciona más recursos, pero es posible que no resuelva todos los problemas de rendimiento. El beneficio depende de los requisitos de recursos de la aplicación. Para ver las prácticas de rendimiento del entorno de integración, consulte [Directrices del entorno de integración](https://experienceleague.adobe.com/es/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment).
 
 Consulte [Solicitud de mejora del entorno de integración](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-27242).
 
@@ -253,7 +253,7 @@ Para solicitar la habilitación, envíe un vale de soporte técnico con el motiv
 
 Una vez habilitado el escalado automático, el tráfico saliente procede de las direcciones IP del nodo de servicio. Actualice las listas de permitidos de terceros según corresponda. Continúe solicitando capacidad antes de los eventos de alto tráfico planeados.
 
-Consulte [Arquitectura escalada](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture) y [Escalado automático](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/autoscaling).
+Consulte [Arquitectura escalada](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture) y [Escalado automático](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/architecture/autoscaling).
 
 #### ¿Cuánto tiempo tarda la habilitación del escalado automático horizontal y qué déclencheur?
 
@@ -282,7 +282,7 @@ Compruebe primero el almacenamiento contratado:
 
 Los aumentos sucesivos de disco pueden estar sujetos a un período de reutilización de AWS. Confirme el tiempo con la asistencia de Adobe antes de solicitar otro aumento.
 
-Ver [Administrar espacio en disco](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space).
+Ver [Administrar espacio en disco](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space).
 
 ### &#x200B;7. Dominios y certificados
 
@@ -297,7 +297,7 @@ Una vez que Adobe agregue el dominio, configure DNS con el tipo de registro nece
 
 Si está configurando tanto el dominio Apex como un subdominio, configure el registro adecuado para cada uno. Si la zona DNS tiene una directiva CAA restrictiva, debe permitir que Let&#39;s Encrypt emita el certificado.
 
-Ver [Lista de comprobación de inicio](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/checklist).
+Ver [Lista de comprobación de inicio](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/launch/checklist).
 
 #### ¿Cuánto tiempo tarda el aprovisionamiento de certificados SSL?
 
@@ -307,7 +307,7 @@ Para un dominio de producción que aún no está activo, solicite los registros 
 
 Si la validación del certificado falla, compruebe que los registros DNS coinciden con los valores proporcionados por Adobe. Si la zona DNS tiene una directiva CAA restrictiva, confirme que permite Let&#39;s Encrypt.
 
-Ver [preguntas frecuentes sobre certificados SSL (TLS)](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq).
+Ver [preguntas frecuentes sobre certificados SSL (TLS)](https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq).
 
 #### ¿Puedo utilizar mi propio certificado SSL?
 
@@ -321,7 +321,7 @@ No adjunte archivos de certificado al ticket. Los archivos adjuntos a un ticket 
 - **Renovación:** renovar más de 30 días antes de la caducidad. De lo contrario, la automatización de Adobe reemplaza el certificado personalizado con un certificado Let&#39;s Encrypt.
 - **Certificados comodín:** solo se admiten como certificados personalizados.
 
-Consulte [Información de caducidad del certificado SSL personalizado](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information).
+Consulte [Información de caducidad del certificado SSL personalizado](https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information).
 
 ### &#x200B;8. Acceso y conectividad
 
@@ -331,7 +331,7 @@ Sí, para ensayo y producción profesionales. Envíe un ticket de asistencia con
 
 #### ¿Dónde puedo encontrar mis direcciones IP de salida para una lista de permitidos de terceros?
 
-Depende del entorno. Para la integración, use las direcciones IP regionales publicadas en [direcciones IP regionales](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses). Para Ensayo y producción de Pro, el tráfico saliente puede utilizar direcciones de nodo o salida basada en NAT a través de nodos principales o de servicio, según la arquitectura del proyecto. Solicite al servicio de asistencia de Adobe que confirme las direcciones IP salientes aplicables a su entorno antes de actualizar listas de permitidos de terceros. Si el escalado automático está habilitado, confirme si también se requieren direcciones IP de nodo de servicio. Si necesita ayuda, abra un caso de asistencia.
+Depende del entorno. Para la integración, use las direcciones IP regionales publicadas en [direcciones IP regionales](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses). Para Ensayo y producción de Pro, el tráfico saliente puede utilizar direcciones de nodo o salida basada en NAT a través de nodos principales o de servicio, según la arquitectura del proyecto. Solicite al servicio de asistencia de Adobe que confirme las direcciones IP salientes aplicables a su entorno antes de actualizar listas de permitidos de terceros. Si el escalado automático está habilitado, confirme si también se requieren direcciones IP de nodo de servicio. Si necesita ayuda, abra un caso de asistencia.
 
 #### ¿Por qué aparecen errores 403 en el administrador?
 
@@ -339,7 +339,7 @@ Una respuesta 403 prohibida significa que la solicitud se entendió, pero se den
 
 #### ¿Cómo configuro AWS PrivateLink?
 
-Envíe un ticket de asistencia técnica con su ID de proyecto, ID de cuenta de AWS, nombre del servicio de punto de conexión y los puertos que necesita (por ejemplo, 3306 para MySQL). Adobe y su equipo completan cada lado de la conexión y, a continuación, acepta la conexión pendiente. La configuración suele tardar unos días hábiles. Para conocer los requisitos previos y los detalles de configuración, consulte [Servicio PrivateLink](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/privatelink-service).
+Envíe un ticket de asistencia técnica con su ID de proyecto, ID de cuenta de AWS, nombre del servicio de punto de conexión y los puertos que necesita (por ejemplo, 3306 para MySQL). Adobe y su equipo completan cada lado de la conexión y, a continuación, acepta la conexión pendiente. La configuración suele tardar unos días hábiles. Para conocer los requisitos previos y los detalles de configuración, consulte [Servicio PrivateLink](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/privatelink-service).
 
 #### ¿Cómo obtengo acceso a New Relic?
 
@@ -351,7 +351,7 @@ Pida al propietario de la cuenta que le añada en **Administración** > **Admini
 - **No se encontró Nerdlet:** Es posible que la aplicación no esté habilitada o que el usuario solo tenga acceso Básico.
 - **El proyecto no está configurado o el propietario de la cuenta no puede obtener acceso a él:** póngase en contacto con el asesor técnico del cliente de Adobe (CTA) o envíe un vale de soporte técnico para obtener ayuda sobre la configuración.
 
-Consulte [No se puede acceder a New Relic en el proyecto de Adobe Commerce Cloud](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account).
+Consulte [No se puede acceder a New Relic en el proyecto de Adobe Commerce Cloud](https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account).
 
 #### ¿Puedo obtener acceso sudo o root, o las contraseñas del servidor?
 
@@ -361,13 +361,13 @@ No. Los entornos de nube son una infraestructura administrada y el acceso está 
 
 No. El acceso SSH requiere un usuario de proyecto con una función en el entorno. Si un proveedor solo necesita transferir archivos, utilice sFTP.
 
-Consulte [Conexiones seguras](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/secure-connections).
+Consulte [Conexiones seguras](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/develop/secure-connections).
 
 #### ¿Por qué no puedo conectarme a través de SSH?
 
 Compruebe que se agrega el usuario al proyecto con un rol en ese entorno y que se ha configurado la autenticación de varios factores. Si acaba de añadir la clave SSH o el usuario, vuelva a implementar el entorno.
 
-Ver [Acceso SSH denegado después de agregar el usuario o la clave SSH](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-34043).
+Ver [Acceso SSH denegado después de agregar el usuario o la clave SSH](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-34043).
 
 ### &#x200B;9. Correo electrónico (SendGrid)
 
@@ -377,7 +377,7 @@ Envíe un ticket de asistencia técnica con el dominio de envío y la dirección
 
 #### Los correos electrónicos no llegan. ¿Qué debería comprobar?
 
-Para la integración y el ensayo inicial, usa la configuración de **Habilitar correos electrónicos salientes** de la consola de Cloud: abre el proyecto, ve a **Entornos**, selecciona el entorno, abre **Configurar entorno** y marca la opción. Esta configuración no controla el ensayo o la producción de Pro, donde el correo electrónico saliente está habilitado de forma predeterminada; es posible que Cloud Console no refleje su estado real. Si necesita confirmar el estado de Pro, póngase en contacto con el Soporte técnico de Adobe Commerce. Consulte [Configurar correos electrónicos salientes](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails). Compruebe que la dirección del remitente utiliza un dominio de su propiedad y que los registros DNS del dominio del remitente están correctamente configurados. Para Ensayo y producción de Pro, confirme que todos los registros de autenticación SendGrid proporcionados por la asistencia técnica se publican en DNS.
+Para la integración y el ensayo inicial, usa la configuración de **Habilitar correos electrónicos salientes** de la consola de Cloud: abre el proyecto, ve a **Entornos**, selecciona el entorno, abre **Configurar entorno** y marca la opción. Esta configuración no controla el ensayo o la producción de Pro, donde el correo electrónico saliente está habilitado de forma predeterminada; es posible que Cloud Console no refleje su estado real. Si necesita confirmar el estado de Pro, póngase en contacto con el Soporte técnico de Adobe Commerce. Consulte [Configurar correos electrónicos salientes](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/project/outgoing-emails). Compruebe que la dirección del remitente utiliza un dominio de su propiedad y que los registros DNS del dominio del remitente están correctamente configurados. Para Ensayo y producción de Pro, confirme que todos los registros de autenticación SendGrid proporcionados por la asistencia técnica se publican en DNS.
 
 Desde el entorno, envíe un mensaje de prueba controlado a una dirección que pueda comprobar y, a continuación, revise la bandeja de entrada y la carpeta de correo no deseado:
 
@@ -389,7 +389,7 @@ En entornos Pro, inspeccione `/var/log/mail.log` en busca de errores de entrega,
 
 Si el problema persiste, envíe un ticket de asistencia con el entorno, la dirección de destinatario afectada, el asunto del mensaje y el tiempo de envío aproximado. El servicio de asistencia técnica puede revisar los registros de actividad de SendGrid de los últimos 30 días.
 
-Ver [servicio de correo electrónico SendGrid](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/sendgrid) y [Configurar correos electrónicos salientes](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails).
+Ver [servicio de correo electrónico SendGrid](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/project/sendgrid) y [Configurar correos electrónicos salientes](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/project/outgoing-emails).
 
 #### ¿Puedo obtener registros de correo electrónico de los últimos 30 días?
 
@@ -407,7 +407,7 @@ La producción no tiene un límite mensual estricto, mientras que la reputación
 
 **Tamaño del mensaje:** mensajes están limitados a 30 MB en total. Mantener los archivos adjuntos por debajo de 10 MB.
 
-Ver [Correos electrónicos no enviados cuando se superaron los créditos de SendGrid](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25701), [limitación de archivos de SendGrid](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation) y [Correos electrónicos que se van a enviar a correo no deseado](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-27596).
+Ver [Correos electrónicos no enviados cuando se superaron los créditos de SendGrid](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-25701), [limitación de archivos de SendGrid](https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation) y [Correos electrónicos que se van a enviar a correo no deseado](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-27596).
 
 ### &#x200B;10. Credenciales e implementaciones
 
@@ -439,7 +439,7 @@ Cuando haya terminado, ejecute:
 vendor/bin/ece-tools cron:enable
 ```
 
-Ver [propiedad Crons](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property).
+Ver [propiedad Crons](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property).
 
 ### &#x200B;11. Obteniendo asistencia
 
@@ -453,4 +453,4 @@ El soporte técnico puede cerrar un caso después de varios intentos de seguimie
 
 #### ¿Cómo recibo notificaciones sobre mantenimiento planificado?
 
-Suscríbete a notificaciones dinámicas en [status.adobe.com](https://status.adobe.com/help/proactivesubscriptions) y selecciona Adobe Commerce.
+Suscríbete a notificaciones dinámicas en [status.adobe.com](https://status.adobe.com/es-es/help/proactivesubscriptions) y selecciona Adobe Commerce.
