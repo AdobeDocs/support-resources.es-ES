@@ -36,7 +36,7 @@ La jerarquía administrativa se puede utilizar para adaptarse a los requisitos �
 
 >[!NOTE]
 >
->La jerarquía administrativa no se aplica a los equipos y clientes. Los clientes de Teams tienen un único rol de **administrador del sistema**. El propietario del contrato (_anteriormente denominado **administrador principal**&#x200B;_) es el administrador del sistema con acceso a los detalles del contrato y al historial de facturación. Si usted es el propietario actual del contrato, puede nombrar a un administrador del sistema existente (_ anteriormente denominado **administrador secundario**&#x200B;_) como propietario del contrato.
+>La jerarquía administrativa no se aplica a los equipos y clientes. Los clientes de Teams tienen un único rol de **administrador del sistema**. El propietario del contrato (_anteriormente denominado **administrador principal**_) es el administrador del sistema con acceso a los detalles del contrato y al historial de facturación. Si usted es el propietario actual del contrato, puede nombrar a un administrador del sistema existente (_ anteriormente denominado **administrador secundario**_) como propietario del contrato.
 
 ![imagen de administrador](../assets/storage_admin.png)
 
@@ -75,7 +75,7 @@ Para agregar o invitar a un administrador:
    >* Las opciones de esta pantalla dependen de su cuenta y de la función de administrador. Puede otorgar los mismos privilegios que tiene o privilegios para un rol suyo en la jerarquía.
    >* Como administrador del sistema de un equipo, solo puede asignar un rol de administrador: administrador del sistema.
 
-1. Seleccione uno o varios roles de administrador.
+1. Select tiene uno o más roles de administrador.
 1. Para tipos de administradores como administrador de productos, administrador de perfiles de producto y administrador de grupos de usuarios, seleccione los productos, perfiles y grupos específicos respectivamente.
 
    >[!NOTE]
