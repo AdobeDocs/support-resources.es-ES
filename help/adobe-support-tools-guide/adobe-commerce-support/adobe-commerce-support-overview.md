@@ -19,14 +19,17 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '78'
+source-wordcount: '96'
 ht-degree: 0%
 ---
 # Resumen de asistencia de Adobe Commerce
 
 Los artículos de soporte de Adobe Commerce le ayudan a abrir y administrar casos de soporte de Adobe Commerce, comprender las políticas y las rutas de escalación, utilizar Adobe Commerce en la infraestructura en la nube, aplicar parches y utilizar herramientas relacionadas con el soporte.
 
+Para obtener respuestas acerca de actualizaciones, mantenimiento, copias de seguridad, ampliación y soporte de los servicios en la nube, consulte [Preguntas frecuentes sobre Adobe Commerce en la infraestructura en la nube](adobe-commerce-on-cloud-infrastructure-faq.md).
+
 Para obtener toda la guía de asistencia, incluidos los productos que no pertenecen a Commerce, consulte [Descripción general de la guía de herramientas y soporte de Adobe](../adobe-support-tools-guide-overview.md).
+
 
