@@ -36,7 +36,7 @@ ht-degree: 1%
 
 El acceso federado de invitados permite a los administradores empresariales incorporar trabajadores de agencias, proveedores y consultores externos en Adobe Admin Console con el mismo SSO y los mismos estándares de seguridad que se aplican a los empleados internos.
 
->[!IImportante]
+>[ !IImportante]
 >
 >El acceso de invitado federado solo está disponible para organizaciones que compraron un plan empresarial directamente desde Adobe y que tienen al menos un directorio federado activo. Si la organización cumple estos criterios pero falta la característica en Admin Console, póngase en contacto con el [soporte técnico de Adobe](https://adminconsole.adobe.com/support).
 
