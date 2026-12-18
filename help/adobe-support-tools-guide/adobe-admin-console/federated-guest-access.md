@@ -56,7 +56,7 @@ A los invitados federados solo se les pueden asignar los siguientes productos:
 - GenStudio
 - Workfront
 
-No se puede asignar ningún otro producto a un invitado federado [sin consumir una licencia](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html). Para proporcionar otros productos a los socios externos, use un [método de incorporación alternativo](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html) que proporcione el derecho de licencia adecuado.
+No se puede asignar ningún otro producto a un invitado federado [sin consumir una licencia](https://helpx.adobe.com/es/business/enterprise/products-entitlements/manage-products/assign-products.html). Para proporcionar otros productos a los socios externos, use un [método de incorporación alternativo](https://helpx.adobe.com/es/business/enterprise/users/users-and-groups/manage-users-individually.html) que proporcione el derecho de licencia adecuado.
 
 ## Ventajas del acceso de invitado federado
 
@@ -121,9 +121,9 @@ Antes del primer inicio de sesión, cada invitado federado completa una verifica
 
 Incorporación de espejos de invitados federados Incorporación de usuarios federados normales:
 
-- **Configurar dominios:** Los administradores [configuran dominios invitados](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) en Admin Console.
+- **Configurar dominios:** Los administradores [configuran dominios invitados](https://helpx.adobe.com/es/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) en Admin Console.
 - **Agregar usuarios:** Los invitados federados se agregan de la misma manera que los usuarios federados normales.
-- **Asignar productos:** Los productos se [asignan](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html) de la misma manera, pero solo se pueden asignar [productos compatibles](#supported-products). Los productos no compatibles, como Photoshop, fallan sin consumir licencias.
+- **Asignar productos:** Los productos se [asignan](https://helpx.adobe.com/es/business/enterprise/products-entitlements/manage-products/assign-products.html) de la misma manera, pero solo se pueden asignar [productos compatibles](#supported-products). Los productos no compatibles, como Photoshop, fallan sin consumir licencias.
 - **Enviar invitaciones de colaboración:** Los correos electrónicos de invitación incluyen el nombre de la organización propietaria del recurso o la instancia, lo que reduce la confusión cuando los usuarios cambian de perfil o cuenta.
 
 Para facilitar la experiencia de inicio de sesión del invitado federado, considere la posibilidad de proporcionar vínculos de inicio de sesión específicos de directorios. Puede encontrar los vínculos de inicio de sesión en Admin Console:
@@ -138,7 +138,7 @@ Cualquier usuario del directorio puede utilizar estos vínculos de inicio de ses
 
 Al iniciar sesión por primera vez, los invitados federados verifican su dirección de correo electrónico y consienten en unirse a la organización que los invita. Después, inician sesión a través del IdP de la empresa que realiza la invitación, como los empleados, incluso mediante el inicio de sesión iniciado por el IdP.
 
-La introducción de una dirección de correo electrónico en la página de inicio de sesión estándar de Adobe no abre una cuenta de invitado federada. En su lugar, utilice [inicio de sesión iniciado por IdP](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) o un vínculo de inicio de sesión del administrador.
+La introducción de una dirección de correo electrónico en la página de inicio de sesión estándar de Adobe no abre una cuenta de invitado federada. En su lugar, utilice [inicio de sesión iniciado por IdP](https://helpx.adobe.com/es/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) o un vínculo de inicio de sesión del administrador.
 
 Cuando una dirección de correo electrónico está vinculada a varias cuentas de Adobe, el conmutador de cuentas las enumera todas después de iniciar sesión. A diferencia del cambio de perfil, el cambio de cuentas requiere volver a autenticarse porque cada cuenta tiene su propia federación o método de autenticación.
 
@@ -167,9 +167,9 @@ El dominio externo que intenta agregar puede fallar durante el proceso de adici�
 
 Si ya ha incorporado socios externos a su organización, actualice esas cuentas en lugar de crear nuevas cuentas de invitado federadas. Esto evita la pérdida de recursos o datos.
 
-Si ha añadido socios externos utilizando sus direcciones de correo electrónico originales, debe actualizar sus cuentas de autenticación. Consulte [Cambiar el tipo de identidad del usuario](https://helpx.adobe.com/business/enterprise/manage-users/switch-user-identity.html).
+Si ha añadido socios externos utilizando sus direcciones de correo electrónico originales, debe actualizar sus cuentas de autenticación. Consulte [Cambiar el tipo de identidad del usuario](https://helpx.adobe.com/es/business/enterprise/manage-users/switch-user-identity.html).
 
-Si ha añadido socios externos como Federated ID en una dirección de correo electrónico diferente al dominio que ha reclamado, debe actualizar sus direcciones de correo electrónico. Para obtener más información, consulte [Editar detalles del usuario](https://helpx.adobe.com/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html).
+Si ha añadido socios externos como Federated ID en una dirección de correo electrónico diferente al dominio que ha reclamado, debe actualizar sus direcciones de correo electrónico. Para obtener más información, consulte [Editar detalles del usuario](https://helpx.adobe.com/es/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html).
 
 **¿Por qué falla la asignación de productos para mis invitados federados?**
 
