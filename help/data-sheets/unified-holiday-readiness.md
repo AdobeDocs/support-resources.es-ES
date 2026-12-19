@@ -243,7 +243,7 @@ Durante el período de ventas máximas de las vacaciones (de mediados de noviemb
 
 ### Preparar para la escala
 
-Siga las recomendaciones de la guía [Planificación y pivotación: un enfoque estratégico para la temporada alta de 2026](https://experienceleague.adobe.com/en/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}, que proporciona estrategias procesables mediante Adobe Commerce (y herramientas opcionales de Adobe Experience Cloud) para ayudarle a planificar, pivotar y ofrecer experiencias de cliente excepcionales en las épocas de más actividad del año.
+Siga las recomendaciones de la guía [Planificación y pivotación: un enfoque estratégico para la temporada alta de 2026](https://experienceleague.adobe.com/es/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}, que proporciona estrategias procesables mediante Adobe Commerce (y herramientas opcionales de Adobe Experience Cloud) para ayudarle a planificar, pivotar y ofrecer experiencias de cliente excepcionales en las épocas de más actividad del año.
 
 ### Prácticas recomendadas
 
